@@ -1,0 +1,50 @@
+[
+  {
+    "CaseName": "Standard_Login_Fast",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "Action": "Login",
+    "SortOption": "",
+    "MaxAllowedSeconds": 10
+  },
+  {
+    "CaseName": "Glitch_Login_ExplicitWait",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Login",
+    "SortOption": "",
+    "MaxAllowedSeconds": 15
+  },
+  {
+    "CaseName": "Standard_Sort_PriceLowToHigh",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "Action": "Sort",
+    "SortOption": "lohi",
+    "MaxAllowedSeconds": 10
+  },
+  {
+    "CaseName": "Glitch_Sort_PriceHighToLow",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Sort",
+    "SortOption": "hilo",
+    "MaxAllowedSeconds": 15
+  },
+  {
+    "CaseName": "Standard_AddToCart",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "Action": "AddToCart",
+    "SortOption": "",
+    "MaxAllowedSeconds": 10
+  },
+  {
+    "CaseName": "Glitch_Full_Checkout",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Checkout",
+    "SortOption": "",
+    "MaxAllowedSeconds": 25
+  }
+]
